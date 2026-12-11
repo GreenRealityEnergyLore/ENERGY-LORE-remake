@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F1013">
+  <meta name="description" content="Energy Lore — slovenská interaktívna hra o elektromobiloch, emisiách a overovaní faktov.">
+  <meta property="og:title" content="Energy Lore — Kvíz o elektromobiloch">
+  <meta property="og:description" content="Overuj fakta o elektromobiloch a emisiách v interaktívnej slovenskej hre Energy Lore.">
+  <meta property="og:type" content="website">
+  <title>Energy Lore — Kvíz o elektromobiloch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/game.js" defer></script>
+  <script src="js/ui.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <p class="eyebrow" id="header-kicker">KVÍZ O ELEKTROMOBILOCH</p>
+        <h1>ENERGY LORE</h1>
+      </div>
+      <div class="header-controls">
+        <div class="score-box" aria-label="Počet bodov">
+          <span class="score-label">BODY</span>
+          <span class="score-value" id="score-value" aria-live="polite">000</span>
+        </div>
+        <div class="font-size-controls" role="group" aria-label="Veľkosť písma">
+          <button id="font-size-smaller" type="button" aria-label="Zmenšiť veľkosť písma">A−</button>
+          <button id="font-size-larger" type="button" aria-label="Zväčšiť veľkosť písma">A+</button>
+        </div>
+        <button class="header-choice-button" id="vehicle-choice-button" type="button"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <nav class="progress-wrap" aria-label="Priebeh hry">
+      <div class="progress-track" id="progress-track"></div>
+      <p class="progress-caption" id="progress-caption" aria-live="polite"></p>
+    </nav>
+
+    <section class="game-area" aria-live="polite" aria-atomic="true">
+      <div id="screen-root"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>UČ SA PÝTAŤ. OVERUJ SI FAKTY.</span>
+    <span>2026</span>
+  </footer>
+</body>
+</html>
